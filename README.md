@@ -4,7 +4,9 @@
 
 # My-Memo
 
-**Google AI Studio**로 만든 로컬 저장 기반 메모(스티키 노트) 웹앱입니다. 검색과 태그 필터링을 지원하는 간단한 개인용 메모장입니다.
+**에이전틱 AI(Agentic AI) 교육 과정**에서 예시 프로젝트로 받은 앱입니다. Google AI Studio로 만들어진 로컬 저장 기반 메모(스티키 노트) 웹앱으로, 검색과 태그 필터링을 지원하는 간단한 개인용 메모장입니다.
+
+> 직접 처음부터 만든 프로젝트가 아니라, 교육 과정에서 예제로 제공받아 구조를 살펴보기 위해 보관 중인 레포입니다.
 
 ## 주요 기능
 
@@ -34,4 +36,4 @@ npm run dev
 
 ## dawn-coffee와의 관계
 
-`dawn-coffee`와 동일한 AI Studio 보일러플레이트(`.gitignore`, `index.html`, `tsconfig.json` 등)에서 출발했지만, 실제 구현 방향은 완전히 다릅니다 — dawn-coffee는 Gemini 기반 판단 에이전트, My-Memo는 순수 프론트엔드 메모 앱입니다.
+같은 에이전틱 AI 교육 과정에서 나온 레포입니다 — `dawn-coffee`는 직접 만든 실습 프로젝트, My-Memo는 그 과정에서 예시로 받은 참고용 프로젝트입니다. 둘 다 동일한 AI Studio 보일러플레이트(`.gitignore`, `index.html`, `tsconfig.json` 등)에서 출발했지만, 실제 구현 방향은 완전히 다릅니다 — dawn-coffee는 Gemini 기반 판단 에이전트, My-Memo는 순수 프론트엔드 메모 앱입니다.
